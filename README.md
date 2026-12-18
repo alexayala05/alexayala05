@@ -4,7 +4,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3600&pause=4000&color=22d3ee&center=true&vCenter=true&width=900&lines=Alexander+Steven+%E2%80%94+Web+Development+student%3BCafe+-+Retro+-+Music+-+Vibe+-+Chill+-+Tecnologia" alt="Banner animado con perfil DevOps">
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Lofi Animation" width="100%" />
 
-## 📌 About Me
+---
+
+**📌 About Me**
+
 Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** student focused on **frontend development**. I enjoy turning designs into clean, responsive interfaces with HTML, CSS and JavaScript
 
 - 🎓 2nd year of DAW (Web Application Development)
@@ -12,21 +15,32 @@ Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** 
 - 💼 **Looking for an internship** where I can learn, contribute to real projects and grow as a developer
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/alexander-steven-ayala-chavez-60843a457/) or by [email](mailto:alx.ayalachavez@gmail.com)
 
-## 🛠️ Projects in practice
+---
+
+**🛠️ Projects in practice**
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=alexayala05&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F351885473%3Fv%3D4" alt="alexayala05 projects" />
+  <picture><img src="https://www.gitskins.com/api/section/projects?username=alexayala05&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F351885473%3Fv%3D4" alt="alexayala05 projects" /></picture>
 </p>
-
-## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=alexayala05&theme=github-dark&mode=dark" alt="Languages Stack" />
+  <a href="https://github.com/alexayala05/WebSonoraResponsive"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alexayala05&amp;repo=WebSonoraResponsive&amp;bg_color=0a0e1a&amp;title_color=38bdf8&amp;icon_color=38bdf8&amp;text_color=c9d1d9&amp;border_color=38bdf8" alt="WebSonoraResponsive" /></a>
+  <a href="https://github.com/alexayala05/buscaminasJS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alexayala05&amp;repo=buscaminasJS&amp;bg_color=0a0e1a&amp;title_color=38bdf8&amp;icon_color=38bdf8&amp;text_color=c9d1d9&amp;border_color=38bdf8" alt="buscaminasJS" /></a>
 </p>
 
-## ⚔️ Languages, Tools & AI
+---
 
-> ## Programming Languages
+**📊 GitHub Stats**
+
+<p align="center">
+  <picture><img src="https://www.gitskins.com/api/section/stack?username=alexayala05&theme=github-dark&mode=dark" alt="Languages Stack" /></picture>
+</p>
+
+---
+
+**⚔️ Languages, Tools & AI**
+
+> **Programming Languages**
 <p align="center">
     <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="48" height="48" />
     <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48" />
@@ -34,34 +48,34 @@ Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** 
     <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="48" height="48" />
 </p>
 
-> ## Frontend
+> **Frontend**
 <p align="center">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
     <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="48" height="48" />
 </p>
 
-> ## Backend
+> **Backend**
 <p align="center">
     <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="48" height="48" />
     <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="48" height="48" />
 </p>
 
-> ## Database
+> **Database**
 <p align="center">
     <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="48" height="48" />
     <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="48" height="48" />
     <img src="https://skillicons.dev/icons?i=mongo" alt="MongoDB" width="48" height="48" />
 </p>
 
-> ## Tools
+> **Tools**
 <p align="center">
     <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" />
     <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="48" height="48" />
     <img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="48" height="48" />
 </p>
 
-> ## AI
+> **AI**
 <p align="center">
     <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" alt="Claude" width="48" height="48" />
     <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" alt="Gemini" width="48" height="48" />
@@ -75,8 +89,9 @@ Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** 
     </picture>
 </p>
 
+---
 
-## 🔗 Connect with Me
+**🔗 Connect with Me**
 <p align="center">
     <a href="https://www.linkedin.com/in/alexander-steven-ayala-chavez-60843a457/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="48" height="48" /></a>
     <a href="mailto:alx.ayalachavez@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="48" height="48" /></a>
