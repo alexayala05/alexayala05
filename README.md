@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=alexayala05&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F351885473%3Fv%3D4" alt="Banner profile" />
+  <picture><img src="https://www.gitskins.com/api/section/hero?username=alexayala05&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F351885473%3Fv%3D4" alt="Banner profile" /></picture>
 </p>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3600&pause=4000&color=22d3ee&center=true&vCenter=true&width=900&lines=Alexander+Steven+%E2%80%94+Web+Development+student%3BCafe+-+Retro+-+Music+-+Vibe+-+Chill+-+Tecnologia" alt="Banner animado con perfil DevOps">
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Lofi Animation" width="100%" />
+<picture><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3600&pause=4000&color=22d3ee&center=true&vCenter=true&width=900&lines=Alexander+Steven+%E2%80%94+Web+Development+student%3BCafe+-+Retro+-+Music+-+Vibe+-+Chill+-+Tecnologia" alt="Banner animado con perfil DevOps" /></picture>
+<picture><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Lofi Animation" width="100%" /></picture>
 
 ---
 
@@ -42,43 +42,43 @@ Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** 
 
 > **Programming Languages**
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=php" alt="PHP" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="48" height="48" />
+    <picture><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=php" alt="PHP" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="48" height="48" /></picture>
 </p>
 
 > **Frontend**
 <p align="center">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
-    <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="48" height="48" />
+    <picture><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /></picture> 
+    <picture><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="48" height="48" /></picture>
 </p>
 
 > **Backend**
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="48" height="48" />
+    <picture><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="48" height="48" /></picture>
 </p>
 
 > **Database**
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=mongo" alt="MongoDB" width="48" height="48" />
+    <picture><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=mongo" alt="MongoDB" width="48" height="48" /></picture>
 </p>
 
 > **Tools**
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="48" height="48" />
+    <picture><img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="48" height="48" /></picture>
 </p>
 
 > **AI**
 <p align="center">
-    <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" alt="Claude" width="48" height="48" />
-    <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" alt="Gemini" width="48" height="48" />
+    <picture><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" alt="Claude" width="48" height="48" /></picture>
+    <picture><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" alt="Gemini" width="48" height="48" /></picture>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@latest/dark/opencode.png" />
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/opencode.svg" alt="OpenCode" width="48" height="48" />
@@ -98,5 +98,5 @@ Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0ea5e9&section=footer&reversal=false&text=Thanks+for+visiting&textBg=false&fontColor=ffffff&fontSize=32&fontAlign=52&fontAlignY=62&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="Footer" width="860" />
+  <picture><img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0ea5e9&section=footer&reversal=false&text=Thanks+for+visiting&textBg=false&fontColor=ffffff&fontSize=32&fontAlign=52&fontAlignY=62&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="Footer" width="860" /></picture>
 </p>
