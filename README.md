@@ -30,7 +30,7 @@ Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** 
 
 ---
 
-**📊 GitHub Stats**
+**📊 GitHub Language Stats**
 
 <p align="center">
   <picture><img src="https://www.gitskins.com/api/section/stack?username=alexayala05&theme=github-dark&mode=dark" alt="Languages Stack" /></picture>
@@ -45,7 +45,6 @@ Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** 
     <picture><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="48" height="48" /></picture>
     <picture><img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48" /></picture>
     <picture><img src="https://skillicons.dev/icons?i=php" alt="PHP" width="48" height="48" /></picture>
-    <picture><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="48" height="48" /></picture>
 </p>
 
 > **Frontend**
@@ -73,6 +72,7 @@ Hi, I'm **Alexander** 👋, a second-year **Web Application Development (DAW)** 
     <picture><img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" /></picture>
     <picture><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="48" height="48" /></picture>
     <picture><img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="48" height="48" /></picture>
+    <picture><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="48" height="48" /></picture>
 </p>
 
 > **AI**
